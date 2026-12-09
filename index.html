@@ -171,7 +171,8 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       <h2>Research at a glance</h2>
       <details open>
         <summary>Problem and Objectives</summary>
-        <p>Describe the problem, who it affects, and the specific objectives your thesis set out to meet.</p>
+        <p>Aging in place has risen in statistic for the past decade, hence the production of smart technology to keep the elderly in check in case of emergencies. The problem with this is the issue of complex interfaces and the privacy concerns. Hence, we made a proposal to develop a safe IoT framework that utilizes sensor fusion and make use of machine learning to help caregivers aid the elderly.</p>
+        <p>Our objective was to design, develop, and evaluate a low-cost, localized Internet of framework utilizing Ambient Sensor Fusion and a screenless Zero-User Interface to support older adults aging in place independently under typical Philippine residential and structural constraints.</p>      
       </details>
       <details>
         <summary>Review of Related Works</summary>
@@ -179,15 +180,16 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       </details>
       <details>
         <summary>Design and Implementation</summary>
-        <p>Explain the structure of your solution, the tools you used, and the decisions that shaped it.</p>
+        <p>Our system consists of a main module and the ceiling module, in which the main module holds the ESP32 microcontroller that controls the sensors for monitoring, and the ceiling module holds another ESP32 that has a fall-detection sensor. Both ESP32 microcontrollers can communicate via an ESP-NOW protocol that lets it send data quickly from approx. 10m. to the main module.</p>
+        <p>We designed this system to implement a more safe and data-private elderly monitoring for the caregivers to provide a more informative feedback.</p>
       </details>
       <details>
         <summary>Findings and Discussion</summary>
-        <p>Report what you found, how it compares with your objectives, and what its limits are.</p>
+        <p>The limitations of the study is only bound by the variation of households and infrastructures that are needed to be measured. The prototype that we proposed is also barebones to what other uses it can be implemented for, like healthcare and security.</p>
       </details>
       <details>
         <summary>Conclusion and Recommendations</summary>
-        <p>Say what the work shows, what future researchers should try next, and any recommendations for users.</p>
+        <p>We proposed this system to help caregivers, relatives, and most of all, the elderly people a way to monitor their livelihoods without being intrusive to their privacy of their own home. A more elaborate purpose for this kind of system is needed for those who would want to take on this study, being in healthcare or security.</p>
       </details>
     </div>
   </section>
@@ -196,10 +198,10 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
     <div class="wrap">
       <h2>Method</h2>
       <ol class="steps">
-        <li><h3>Requirements gathering</h3><p>Surveys, interviews, or literature review used to define the problem.</p></li>
-        <li><h3>Design</h3><p>Prototypes, architecture, or research design chosen and why.</p></li>
-        <li><h3>Build and data collection</h3><p>How the system was developed or how the data was gathered.</p></li>
-        <li><h3>Evaluation</h3><p>Tests, metrics, and participants used to judge the results.</p></li>
+        <li><h3>Requirements gathering</h3><p>Surveyed 50 different people on the subject of monitoring.</p></li>
+        <li><h3>Design</h3><p>Designed the schematics and diagrams for different sensors.</p></li>
+        <li><h3>Build and data collection</h3><p>Developed each sensor headers and obtained daily patterns as data</p></li>
+        <li><h3>Evaluation</h3><p>Tested each sensors, and made sure it notifies the caregiver.</p></li>
       </ol>
     </div>
   </section>
@@ -209,9 +211,9 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       <h2>Results</h2>
       <div class="figs">
         <!-- EDIT: replace each .frame content with <img src="images/figure1.png" alt="Describe the figure"> -->
-        <figure><div class="frame">Figure 1 placeholder</div><figcaption>Figure 1. Describe what the figure shows and the main takeaway.</figcaption></figure>
-        <figure><div class="frame">Figure 2 placeholder</div><figcaption>Figure 2. Describe what the figure shows and the main takeaway.</figcaption></figure>
-        <figure><div class="frame">Figure 3 placeholder</div><figcaption>Figure 3. Describe what the figure shows and the main takeaway.</figcaption></figure>
+        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 1. Describe what the figure shows and the main takeaway.</figcaption></figure>
+        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 2. Describe what the figure shows and the main takeaway.</figcaption></figure>
+        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 3. Describe what the figure shows and the main takeaway.</figcaption></figure>
       </div>
     </div>
   </section>
