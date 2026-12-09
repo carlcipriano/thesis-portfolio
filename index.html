@@ -77,6 +77,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1}
 details[open] summary::after{content:"\2212"}
 details p{max-width:40rem;margin:.8rem 0 0}
+details p{text-indent:2rem}
 
 /* method: a real sequence, so numbered */
 .steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
@@ -172,11 +173,13 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       <details open>
         <summary>Problem and Objectives</summary>
         <p>Aging in place has risen in statistic for the past decade, hence the production of smart technology to keep the elderly in check in case of emergencies. The problem with this is the issue of complex interfaces and the privacy concerns. Hence, we made a proposal to develop a safe IoT framework that utilizes sensor fusion and make use of machine learning to help caregivers aid the elderly.</p>
-        <p>Our objective was to design, develop, and evaluate a low-cost, localized Internet of framework utilizing Ambient Sensor Fusion and a screenless Zero-User Interface to support older adults aging in place independently under typical Philippine residential and structural constraints.</p>      
-      </details>
-      <details>
-        <summary>Review of Related Works</summary>
-        <p>Name the key studies or systems you built on, and say where your work differs from them.</p>
+        <p>Specific Objectives:</p>
+          <ol>
+            <li>Design and assemble a localized IoT network utilizing affordable, off-the-shelf passive sensors communicating via ESP-NOW to a localized edge gateway, ensuring the system operates completely offline.</li>
+            <li>Develop and deploy an unsupervised machine learning model (Isolation Forest)on the edge gateway to analyze and map a senior's daily household routines, and accurately flag behavioral anomalies.</li>
+            <li>Build an automated multi-stage actuation loop that triggers locally, and then sent to an application through a relay connection.</li>
+            <li>Test and validate the physical prototype within a residential environment to measure its processing latency, system reliability and data continuity during simulated internet provider (ISP) outages, and its accuracy in differentiating true emergencies from false alarms.</li>
+          </ol>      
       </details>
       <details>
         <summary>Design and Implementation</summary>
@@ -198,9 +201,9 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
     <div class="wrap">
       <h2>Method</h2>
       <ol class="steps">
-        <li><h3>Requirements gathering</h3><p>Surveyed 50 different people on the subject of monitoring.</p></li>
-        <li><h3>Design</h3><p>Designed the schematics and diagrams for different sensors.</p></li>
-        <li><h3>Build and data collection</h3><p>Developed each sensor headers and obtained daily patterns as data</p></li>
+        <li><h3>Requirements Gathering</h3><p>Surveyed 50 different people on the subject of monitoring.</p></li>
+        <li><h3>Designing</h3><p>Designed the schematics and diagrams for different sensors.</p></li>
+        <li><h3>Building and Data Collection</h3><p>Developed each sensor headers and obtained daily patterns as data</p></li>
         <li><h3>Evaluation</h3><p>Tested each sensors, and made sure it notifies the caregiver.</p></li>
       </ol>
     </div>
