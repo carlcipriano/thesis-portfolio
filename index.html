@@ -183,8 +183,7 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       </details>
       <details>
         <summary>Design and Implementation</summary>
-        <p>Our system consists of a main module and the ceiling module, in which the main module holds the ESP32 microcontroller that controls the sensors for monitoring, and the ceiling module holds another ESP32 that has a fall-detection sensor. Both ESP32 microcontrollers can communicate via an ESP-NOW protocol that lets it send data quickly from approx. 10m. to the main module.</p>
-        <p>We designed this system to implement a more safe and data-private elderly monitoring for the caregivers to provide a more informative feedback.</p>
+        <p>We designed this system to implement a more safe and data-private elderly monitoring for the caregivers to provide a more informative feedback with the use of ESP-NOW and Ambient Sesor Fusion.</p>
       </details>
       <details>
         <summary>Findings and Discussion</summary>
@@ -214,9 +213,9 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
       <h2>Results</h2>
       <div class="figs">
         <!-- EDIT: replace each .frame content with <img src="images/figure1.png" alt="Describe the figure"> -->
-        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 1. Describe what the figure shows and the main takeaway.</figcaption></figure>
-        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 2. Describe what the figure shows and the main takeaway.</figcaption></figure>
-        <figure><img src="images/figure1.png" alt="Describe the figure"><figcaption>Figure 3. Describe what the figure shows and the main takeaway.</figcaption></figure>
+        <figure><img src="images/figure_1.png" alt="Describe the figure"><figcaption>Figure 1. Prototype of the elderly monitoring system.</figcaption></figure>
+        <figure><img src="images/figure_2.png" alt="Describe the figure"><figcaption>Figure 2. Remote/ceiling module with fall-detection sensor. The ESP32 inside communicates with the main module through wireless ESP-NOW protocol to quickly send sensor data in realtime.</figcaption></figure>
+        <figure><img src="images/figure_3.png" alt="Describe the figure"><figcaption>Figure 3. Main module and other consisting parts that are common in an houshold. The red buttons are for notifying the caregiver in times of emergency. It also holds a battery in case of power outages.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -238,9 +237,9 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
     <div class="wrap">
       <h2>References</h2>
       <ol class="refs">
-        <li>Author, A. (Year). <i>Title of the work</i>. Publisher or Journal.</li>
-        <li>Author, B., &amp; Author, C. (Year). Title of the article. <i>Journal Name</i>, 12(3), 45–67.</li>
-        <li>Author, D. (Year). Title of the web page. Site name. https://example.com</li>
+        <li>Jovanovic, M., Mitrov, G., Zdravevski, E., Lameski, P., Colantonio, S., Kampel, M., Tellioglu, H., & Florez-Revuelta, F. (2022). Ambient assisted living: Scoping review of artificial intelligence models, domains, technology, and concerns. Journal of Medical Internet Research, 24(11), e36553. https://doi.org/10.2196/36553</li>
+        <li>Ramasamy, K., & Vetrivelan, P. (2022). Analysis of human activities in smart home using Abnormal Activity Recognition algorithm (AAR) and visualization techniques. International Journal of Early Childhood Special Education, 14(5), 654–661. https://doi.org/10.9756/INTJECSE/V14I5.74</li>
+        <li>Shinde, S., & Arjun, R. (2020). Activity recognition and anomaly detection in smart homes. ResearchGate Technical Report, 1–11. 10.1016/j.neucom.2020.10.102.</li>
       </ol>
     </div>
   </section>
@@ -248,7 +247,7 @@ footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
 
 <footer>
   <div class="wrap">
-    <p>[Team Name] · [University] · [Year]. Questions about this work? Email <a href="mailto:name@example.com">name@example.com</a>.</p>
+    <p>CS4A-06 · Laguna State Polytechinc University - Sta Cruz · 2026-2027</p>
   </div>
 </footer>
 
